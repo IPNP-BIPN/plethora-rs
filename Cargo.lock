@@ -2479,9 +2479,9 @@ checksum = "009dbb7700f11c55ef83aebbe4c0e9cf1f1ac0844bd8d6f00dc38f302026e13a"
 
 [[package]]
 name = "trim-galore"
-version = "2.6.0"
+version = "2.7.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a84d318cd2d6399f674bc81b9c72999ec9c67422bf6d5ece01a5e3e97ebc6e8e"
+checksum = "a9b230a75f5f249f5e962ab7450d173dc6e98c5b3dcba88a6df9360a19488ad9"
 dependencies = [
  "anyhow",
  "clap",
